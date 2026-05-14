@@ -1,0 +1,19 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(charset="utf-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    link(href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet")
+    link(href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet")
+    title Bootstrap Example
+    script(src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js")
+    title Gestión de Calificaciones
+  body
+    h1 Gestión de Calificaciones
+    .dropdown
+      button.btn.btn-secondary.dropdown-toggle(type="button", data-bs-toggle="dropdown", aria-expanded="false") Lista de estudiantes
+      ul.dropdown-menu
+        each estudiante in estudiantes
+          li
+            a.dropdown-item(href=`/calificaciones/${estudiante.id}`)= estudiante.nombre
